@@ -15,7 +15,7 @@ i enjoy building pratical cybersecurity project that demostrate real-world skill
   ## Project
   | project | Description | Repositary |
   | ------- | ------------|------------|
-  | OSINT Investigation | conducted an OSINT investigation on a target organization |
+  | OSINT Investigation | conducted an OSINT investigation on a target organization | https://github.com/Aquapx4/osint-project |
   | LOG ANALYSIS | ANALYSED IIS and windows invent Logs to identify attacks | coming soon |
   | Malware Analysis | completed malware analysis project | coming soon too |
 
