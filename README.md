@@ -17,6 +17,7 @@ i enjoy building pratical cybersecurity project that demostrate real-world skill
   | ------- | ------------|------------|
   | OSINT Investigation | conducted an OSINT investigation on a target organization |
   | LOG ANALYSIS | ANALYSED IIS and windows invent Logs to identify attacks | coming soon |
+  | Malware Analysis | completed malware analysis project | coming soon too |
 
 ## Skills
 
